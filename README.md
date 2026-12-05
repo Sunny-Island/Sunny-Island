@@ -15,10 +15,10 @@
 - [Sunny-Island/how-to-optimize-gemm](https://github.com/Sunny-Island/how-to-optimize-gemm) - 
 - [Sunny-Island/winograd-onlyJava](https://github.com/Sunny-Island/winograd-onlyJava) - 
 - [Sunny-Island/pulsar-io-hudi](https://github.com/Sunny-Island/pulsar-io-hudi) - 
+- [Sunny-Island/pulsar-io-iotdb](https://github.com/Sunny-Island/pulsar-io-iotdb) - Data sink connector for IoTDB(https://github.com/apache/iotdb)
 - [Sunny-Island/Resources](https://github.com/Sunny-Island/Resources) - save Resources such as images and books
 - [Sunny-Island/Sunny-Island.github.io](https://github.com/Sunny-Island/Sunny-Island.github.io) - 
 - [Sunny-Island/Kafka2hdfs](https://github.com/Sunny-Island/Kafka2hdfs) - 美团大作业：用flink读取kafka写入hdfs
-- [Sunny-Island/daily-leetcode](https://github.com/Sunny-Island/daily-leetcode) - 
 
 #### 🔭 Latest releases I've contributed to
 
@@ -54,7 +54,7 @@
 - [google/flatbuffers](https://github.com/google/flatbuffers) - FlatBuffers: Memory Efficient Serialization Library (2 months ago)
 - [xtensor-stack/xsimd](https://github.com/xtensor-stack/xsimd) - C&#43;&#43; wrappers for SIMD intrinsics and parallelized, optimized mathematical functions (SSE, AVX, AVX512, NEON, SVE, WebAssembly, VSX, RISC-V)) (2 months ago)
 - [apache/arrow](https://github.com/apache/arrow) - Apache Arrow is the universal columnar format and multi-language toolbox for fast data interchange and in-memory analytics (2 months ago)
-- [tile-ai/tilelang](https://github.com/tile-ai/tilelang) -  Domain-specific language designed to streamline the development of high-performance GPU/CPU/Accelerators kernels (2 months ago)
+- [tile-ai/tilelang](https://github.com/tile-ai/tilelang) -  Domain-specific language designed to streamline the development of high-performance GPU/CPU/Accelerators kernels (3 months ago)
 - [zhaochenyang20/Awesome-ML-SYS-Tutorial](https://github.com/zhaochenyang20/Awesome-ML-SYS-Tutorial) - My learning notes for ML SYS. (3 months ago)
 - [kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake) - Mooncake is the serving platform for Kimi, a leading LLM service provided by Moonshot AI. (3 months ago)
 - [sgl-project/sglang-omni](https://github.com/sgl-project/sglang-omni) - High Performance Serving Runtime For Interactive Super Intelligence System (3 months ago)
